@@ -136,8 +136,8 @@
     async function init() {
         try {
             const [answersRes, guessesRes] = await Promise.all([
-                fetch('sextet_answers.txt?v=2'),
-                fetch('sextet_words.txt?v=1')
+                fetch('sextet_answers.txt?v=3'),
+                fetch('sextet_words.txt?v=2')
             ]);
             const answersText = await answersRes.text();
             const guessesText = await guessesRes.text();

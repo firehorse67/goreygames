@@ -173,9 +173,9 @@
     async function init() {
         try {
             const [fullRes, commonRes, poolRes] = await Promise.all([
-                fetch('target_full.txt?v=2'),
-                fetch('target_common.txt?v=4'),
-                fetch('target_pool.txt?v=5')
+                fetch('target_full.txt?v=3'),
+                fetch('target_common.txt?v=5'),
+                fetch('target_pool.txt?v=6')
             ]);
             const [fullText, commonText, poolText] = await Promise.all([
                 fullRes.text(), commonRes.text(), poolRes.text()
@@ -223,11 +223,10 @@
         }
     }
 
-    // All scored words for the current `letters` + `center`. Excludes plurals and
-    // third-person singular verbs whose base form is itself a word.
+    // All scored words for the current `letters` + `center`.
     function buildPossible() {
         allPossible = commonList.filter(word =>
-            word.includes(center) && fitsLetters(word) && !pluralExcluded(word)
+            word.includes(center) && fitsLetters(word)
         );
         allPossibleSet = new Set(allPossible);
     }
@@ -243,7 +242,9 @@
         return true;
     }
 
-    function pluralExcluded(word) {
+    // Only for choosing the rejection message: plurals are already absent from the
+    // dictionary, and real S-words (ALWAYS, STATUS) must not be blocked here.
+    function isPlural(word) {
         if (!word.endsWith('S') || word.endsWith('SS')) return false;
         const base = word.slice(0, -1);
         return dictionarySet.has(base) || dictionarySet.has(base + 'E');
@@ -370,8 +371,6 @@
             currentInput = ""; saveSession();
         } else if (!fitsLetters(word)) {
             msg.innerText = dictionarySet.has(word) ? "Letter used too many times" : "Not in dictionary";
-        } else if (pluralExcluded(word)) {
-            msg.innerText = "No plurals";
         } else if (dictionarySet.has(word)) {
             // Real word, fits the grid, but too obscure to be required: bonus.
             foundWords.push(word);
@@ -387,7 +386,7 @@
             }
             currentInput = ""; saveSession();
         } else {
-            msg.innerText = "Not in dictionary";
+            msg.innerText = isPlural(word) ? "No plurals" : "Not in dictionary";
         }
         updateUI();
     }

@@ -199,7 +199,6 @@ activist
 activity
 actor
 actress
-acts
 actual
 actuality
 actually
@@ -280,8 +279,6 @@ admitted
 admitting
 admixture
 adobe
-adolphus
-adonis
 adopt
 adopted
 adopter
@@ -331,7 +328,6 @@ advisory
 advocacy
 advocate
 advocated
-aedes
 aegis
 aeon
 aeration
@@ -386,7 +382,6 @@ aforesaid
 afoul
 afraid
 afresh
-afrikaans
 after
 aftercare
 afterglow
@@ -426,7 +421,6 @@ agitated
 agitating
 agitation
 agitator
-agnes
 agnostic
 agonist
 agonizing
@@ -506,7 +500,6 @@ albeit
 albino
 album
 albumin
-albus
 alchemist
 alchemy
 alcohol
@@ -524,7 +517,6 @@ alerting
 alertness
 alexander
 alexia
-alexis
 alfa
 alfalfa
 algae
@@ -614,7 +606,6 @@ alongside
 aloof
 alopecia
 aloud
-aloysius
 alpaca
 alpha
 alphabet
@@ -708,7 +699,6 @@ amongst
 amoral
 amorous
 amorphous
-amos
 amount
 amounted
 amounting
@@ -761,7 +751,6 @@ anarchic
 anarchism
 anarchist
 anarchy
-anas
 anathema
 anatomic
 anatomy
@@ -776,7 +765,6 @@ anchorman
 anchovy
 ancient
 ancillary
-andreas
 androgen
 androgynous
 android
@@ -791,7 +779,6 @@ anew
 angel
 angelic
 angelica
-angelus
 anger
 angered
 angering
@@ -810,7 +797,6 @@ angst
 anguish
 anguished
 angular
-angus
 anhydrous
 anil
 anima
@@ -864,7 +850,6 @@ answer
 answered
 answering
 antarctic
-antares
 ante
 anted
 antelope
@@ -894,7 +879,6 @@ antiwar
 antler
 antlered
 antsy
-anubis
 anus
 anvil
 anxiety
@@ -926,7 +910,6 @@ aphorism
 apical
 apiece
 aping
-apis
 aplenty
 apnea
 apocrypha
@@ -1002,14 +985,12 @@ aptly
 aqua
 aquaria
 aquarium
-aquarius
 aquatic
 aqueduct
 aqueous
 aquifer
 arabic
 arabica
-arabidopsis
 arable
 arbiter
 arbitrage
@@ -1031,7 +1012,6 @@ arched
 archer
 archery
 archetype
-archimedes
 arching
 architect
 archival
@@ -1063,12 +1043,9 @@ argyle
 argyll
 aria
 arid
-aries
 arise
 arisen
 arising
-arkansas
-arles
 armada
 armadillo
 armament
@@ -1089,7 +1066,6 @@ armoured
 armourer
 armoury
 armpit
-arms
 army
 aroma
 aromatic
@@ -1127,7 +1103,6 @@ arsenic
 arson
 arsonist
 artefact
-artemis
 artemisia
 arterial
 artery
@@ -1171,7 +1146,6 @@ ascribing
 asexual
 ashamed
 ashen
-ashes
 ashore
 ashram
 ashtray
@@ -1272,7 +1246,6 @@ atheism
 atheist
 atheistic
 athenaeum
-athens
 atherosclerosis
 athlete
 athletic
@@ -1354,14 +1327,12 @@ augmented
 augur
 augured
 august
-augustus
 auld
 aunt
 auntie
 aunty
 aura
 aural
-aurelius
 aureus
 aurora
 auspicious
@@ -1428,7 +1399,6 @@ aviation
 aviator
 avid
 avidly
-avis
 avocado
 avoid
 avoidable
@@ -1470,7 +1440,6 @@ awol
 awry
 axed
 axel
-axes
 axial
 axillary
 axing
@@ -1498,7 +1467,6 @@ baboon
 babu
 baby
 baccarat
-bacchus
 bach
 bachelor
 bacillus
@@ -1686,7 +1654,6 @@ baptize
 baptized
 baptizing
 barb
-barbados
 barbarian
 barbaric
 barbarism
@@ -1728,7 +1695,6 @@ barlow
 barmaid
 barman
 barn
-barnabas
 barnacle
 barnyard
 barometer
@@ -1929,7 +1895,6 @@ beeped
 beeper
 beeping
 beer
-bees
 beeswax
 beet
 beetle
@@ -2066,7 +2031,6 @@ besides
 besieged
 besieging
 bespoke
-bess
 best
 bested
 bestow
@@ -2077,7 +2041,6 @@ betel
 beth
 bethel
 bethesda
-betis
 betray
 betrayal
 betrayed
@@ -2252,7 +2215,6 @@ blacker
 blackest
 blackface
 blackfish
-blackfriars
 blacking
 blackish
 blackjack
@@ -2338,6 +2300,7 @@ blindside
 blink
 blinked
 blinker
+blinkered
 blinking
 blip
 blipping
@@ -2499,7 +2462,6 @@ boiled
 boiler
 boiling
 boing
-bois
 boisterous
 bola
 bold
@@ -2622,7 +2584,6 @@ boredom
 borehole
 borer
 boring
-boris
 born
 borne
 boron
@@ -2857,7 +2818,6 @@ brig
 brigade
 brigaded
 brigadier
-briggs
 bright
 brighten
 brighter
@@ -2965,14 +2925,12 @@ brunt
 brush
 brushed
 brushing
-brussels
 brut
 brutal
 brutality
 brutally
 brute
 brutish
-brutus
 bubble
 bubbled
 bubblegum
@@ -3260,7 +3218,6 @@ cade
 cadence
 cadet
 cadmium
-cadmus
 cadre
 caesar
 caesarean
@@ -3277,7 +3234,6 @@ cake
 caked
 cakewalk
 caking
-calais
 calamari
 calamitous
 calamity
@@ -3347,7 +3303,6 @@ campsite
 campus
 campy
 camshaft
-camus
 canal
 canard
 canary
@@ -3374,7 +3329,6 @@ caner
 canfield
 canine
 caning
-canis
 canister
 canna
 cannabis
@@ -3488,7 +3442,6 @@ caring
 carle
 carlin
 carling
-carlos
 carman
 carmen
 carmine
@@ -3564,7 +3517,6 @@ cassava
 casserole
 cassette
 cassia
-cassius
 cast
 castaway
 caste
@@ -3682,7 +3634,6 @@ cellular
 cellulite
 celluloid
 cellulose
-celsius
 cement
 cemented
 cementing
@@ -3713,7 +3664,6 @@ centurion
 century
 ceramic
 ceramics
-cerberus
 cereal
 cerebral
 ceremony
@@ -3812,7 +3762,6 @@ chariot
 charisma
 charity
 charlatan
-charles
 charley
 charlie
 charlotte
@@ -4010,11 +3959,8 @@ chow
 chowder
 chowed
 chowing
-chris
 christen
 christie
-christmas
-christos
 christy
 chroma
 chromatic
@@ -4024,7 +3970,6 @@ chromed
 chromium
 chronic
 chronicle
-chronos
 chrysalis
 chub
 chubbier
@@ -4163,7 +4108,6 @@ clasped
 clasping
 class
 classed
-classes
 classic
 classical
 classier
@@ -4174,7 +4118,6 @@ classroom
 classy
 clatter
 clattered
-claudius
 clause
 clavicle
 claw
@@ -4476,7 +4419,6 @@ colliding
 collie
 collier
 colliery
-collins
 collision
 colloidal
 collude
@@ -4599,7 +4541,6 @@ compared
 comparing
 compass
 compassed
-compasses
 comped
 compel
 compelled
@@ -4887,7 +4828,6 @@ coop
 cooped
 cooper
 cooperate
-coos
 coot
 cooter
 cope
@@ -4924,7 +4864,6 @@ corer
 corgi
 coriander
 coring
-coriolanus
 cork
 corked
 corker
@@ -4936,7 +4875,6 @@ cornbread
 cornea
 corneal
 corned
-cornelius
 corner
 cornered
 cornering
@@ -4946,7 +4884,6 @@ cornice
 corniest
 corning
 cornmeal
-cornwallis
 corny
 corolla
 corollary
@@ -4982,13 +4919,11 @@ corrupter
 corsair
 corset
 corseted
-cortes
 cortex
 cortical
 cortisol
 cortisone
 corvette
-corvus
 cory
 cosier
 cosine
@@ -5061,10 +4996,7 @@ courage
 courageous
 courant
 courier
-cours
 course
-coursed
-courser
 coursing
 court
 courted
@@ -5278,7 +5210,6 @@ cringing
 cripple
 crippled
 crippling
-cris
 crises
 crisis
 crisp
@@ -5517,7 +5448,6 @@ curtail
 curtailed
 curtain
 curtained
-curtis
 curvature
 curve
 curveball
@@ -5575,8 +5505,6 @@ cycling
 cyclist
 cyclone
 cyclonic
-cyclops
-cygnus
 cylinder
 cymbal
 cynic
@@ -5585,7 +5513,6 @@ cynically
 cynicism
 cypher
 cypress
-cyrus
 cyst
 cysteine
 cystic
@@ -5603,7 +5530,6 @@ dabbling
 dachshund
 dada
 daddy
-daedalus
 daemon
 daffodil
 daffy
@@ -5626,7 +5552,6 @@ dalton
 damage
 damaged
 damaging
-damascus
 damask
 dame
 dammed
@@ -5672,7 +5597,6 @@ dared
 daredevil
 daresay
 daring
-darius
 dark
 darken
 darkened
@@ -5721,7 +5645,6 @@ dawning
 daybreak
 daydream
 daylight
-days
 daytime
 daze
 dazed
@@ -5954,8 +5877,6 @@ defused
 defusing
 defy
 defying
-degas
-degassing
 degrade
 degraded
 degrading
@@ -6038,9 +5959,7 @@ denied
 denier
 denigrate
 denim
-denis
 denning
-dennis
 denote
 denoted
 denoting
@@ -6301,7 +6220,6 @@ dichotomy
 dicing
 dick
 dicked
-dickens
 dicker
 dickey
 dickie
@@ -6354,7 +6272,6 @@ dignified
 dignity
 digress
 digressed
-digs
 dike
 dilate
 dilated
@@ -6667,6 +6584,7 @@ doctrinal
 doctrine
 document
 dodder
+doddering
 dodge
 dodgeball
 dodged
@@ -6675,7 +6593,6 @@ dodging
 dodgy
 dodo
 doer
-does
 doest
 doffing
 doge
@@ -6758,9 +6675,7 @@ doper
 dopey
 doping
 dorado
-dorcas
 dore
-doris
 dork
 dorky
 dorm
@@ -6799,7 +6714,6 @@ douching
 dough
 doughnut
 doughty
-douglas
 dour
 douse
 doused
@@ -7001,7 +6915,6 @@ duality
 dubbed
 dubbing
 dubious
-dubs
 duce
 duchess
 duchy
@@ -7170,13 +7083,11 @@ eaten
 eater
 eatery
 eating
-eats
 eavesdrop
 ebbed
 ebbing
 ebony
 eccentric
-ecclesiastes
 echelon
 echo
 echoed
@@ -7304,7 +7215,6 @@ elevation
 elevator
 eleven
 eleventh
-elias
 elicit
 elicited
 eliciting
@@ -7331,8 +7241,6 @@ elude
 eluded
 eluding
 elusive
-elves
-elvis
 elvish
 elysian
 emaciated
@@ -7555,7 +7463,6 @@ enmity
 ennui
 enormity
 enormous
-enos
 enough
 enquire
 enquired
@@ -7686,7 +7593,6 @@ erase
 erased
 eraser
 erasing
-erasmus
 erasure
 erect
 erected
@@ -7700,7 +7606,6 @@ ermine
 erode
 eroded
 eroding
-eros
 erosion
 erotic
 erotica
@@ -7932,7 +7837,6 @@ exert
 exerted
 exerting
 exertion
-exes
 exhale
 exhaled
 exhaling
@@ -8371,7 +8275,6 @@ fender
 fending
 fennel
 feral
-fergus
 ferment
 fermented
 fermenter
@@ -8441,14 +8344,12 @@ fico
 fiction
 fictional
 fictitious
-ficus
 fiddle
 fiddled
 fiddler
 fiddling
 fiddly
 fidelity
-fides
 fidget
 fidgeted
 fidgeting
@@ -8803,7 +8704,6 @@ floppy
 flora
 floral
 florence
-flores
 florist
 floss
 flossed
@@ -9114,8 +9014,6 @@ framework
 framing
 franc
 franchise
-francis
-francois
 frank
 franked
 frankfurt
@@ -9613,8 +9511,6 @@ german
 germanic
 germanium
 germinate
-gers
-gervais
 gestalt
 gestapo
 gestation
@@ -9639,6 +9535,7 @@ ghoul
 ghoulish
 giant
 gibber
+gibbering
 gibberish
 gibbon
 gibson
@@ -9661,7 +9558,6 @@ gild
 gilded
 gilder
 gilding
-giles
 gill
 giller
 gilling
@@ -9720,7 +9616,6 @@ glared
 glaring
 glass
 glassed
-glasses
 glassing
 glassware
 glassy
@@ -9794,6 +9689,7 @@ gloving
 glow
 glowed
 glower
+glowered
 glowering
 glowing
 glucose
@@ -9852,7 +9748,6 @@ godmother
 godsend
 godson
 goer
-goes
 goggle
 goggled
 gogo
@@ -9862,7 +9757,6 @@ golden
 goldeneye
 goldfinch
 goldfish
-goldilocks
 goldsmith
 goldstone
 golem
@@ -10124,7 +10018,6 @@ griping
 gripped
 gripper
 gripping
-gris
 grisly
 grist
 grit
@@ -10157,7 +10050,6 @@ grope
 groped
 groper
 groping
-gros
 gross
 grossed
 grosser
@@ -10296,7 +10188,6 @@ gushed
 gusher
 gushing
 gust
-gustavus
 gusted
 gusting
 gusto
@@ -10445,6 +10336,7 @@ hangout
 hangover
 hank
 hanker
+hankered
 hankering
 hansel
 hanuman
@@ -10524,7 +10416,6 @@ harpooned
 harpy
 harried
 harrier
-harris
 harrow
 harrowed
 harrower
@@ -10783,7 +10674,6 @@ herbarium
 herbed
 herbicide
 herculean
-hercules
 herd
 herded
 herder
@@ -11199,7 +11089,6 @@ hugest
 hugged
 hugger
 hugging
-hughes
 hula
 hulk
 hulking
@@ -11357,7 +11246,6 @@ hysterics
 ibex
 ibis
 ibuprofen
-icarus
 iceberg
 iced
 iceman
@@ -11378,7 +11266,6 @@ identify
 identity
 ideologue
 ideology
-ides
 idiocy
 idiom
 idiomatic
@@ -11399,7 +11286,6 @@ idyll
 idyllic
 iffy
 igloo
-ignatius
 igneous
 ignite
 ignited
@@ -11422,7 +11308,6 @@ iller
 illest
 illiberal
 illicit
-illinois
 illness
 illogical
 illusion
@@ -11774,7 +11659,6 @@ inker
 inking
 inkjet
 inkling
-inks
 inky
 inlaid
 inland
@@ -11964,7 +11848,6 @@ inventive
 inventiveness
 inventor
 inventory
-inverness
 inverse
 inversely
 inversion
@@ -12009,7 +11892,6 @@ ironic
 ironing
 ironwood
 irony
-iroquois
 irregular
 irrigate
 irrigated
@@ -12019,7 +11901,6 @@ irritate
 irritated
 ischemia
 ischemic
-isis
 island
 islander
 isle
@@ -12073,7 +11954,6 @@ jackpot
 jacky
 jacobin
 jacquard
-jacques
 jade
 jaded
 jaeger
@@ -12092,19 +11972,15 @@ jake
 jalapeno
 jamb
 jamboree
-james
 jammed
 jammer
 jamming
 janitor
-janos
-janus
 japonica
 jargon
 jarl
 jarred
 jarring
-jarvis
 jasmin
 jasmine
 jasper
@@ -12149,7 +12025,6 @@ jest
 jester
 jesting
 jesuit
-jesus
 jetted
 jetting
 jettison
@@ -12196,7 +12071,6 @@ joey
 jogged
 jogger
 jogging
-johannes
 johnny
 join
 joined
@@ -12218,8 +12092,6 @@ jolly
 jolt
 jolted
 jolting
-jonas
-jones
 joseph
 josh
 joshing
@@ -12245,7 +12117,6 @@ joystick
 juba
 jubilant
 jubilee
-judas
 judder
 judge
 judged
@@ -12274,8 +12145,6 @@ juke
 jukebox
 juked
 juking
-jules
-julius
 jumble
 jumbled
 jumbling
@@ -12291,7 +12160,6 @@ juncture
 jungle
 junior
 juniper
-junius
 junk
 junked
 junker
@@ -12311,7 +12179,6 @@ justice
 justified
 justify
 justly
-justus
 jute
 jutted
 jutting
@@ -12416,7 +12283,6 @@ kidnaped
 kidnapped
 kidnapper
 kidney
-kids
 kike
 kill
 killed
@@ -12481,7 +12347,6 @@ kitting
 kitty
 kiva
 kiwi
-klaus
 knack
 knacker
 knackered
@@ -12549,7 +12414,6 @@ kraft
 kraken
 kremlin
 krill
-kris
 krone
 kroner
 krypton
@@ -12688,7 +12552,6 @@ largest
 largo
 lark
 larking
-lars
 larva
 larvae
 larval
@@ -12793,7 +12656,6 @@ layout
 layover
 layup
 lazar
-lazarus
 lazier
 laziest
 lazily
@@ -12873,7 +12735,6 @@ leer
 leered
 leering
 leery
-lees
 leeward
 leeway
 left
@@ -12972,15 +12833,12 @@ levering
 leviathan
 levied
 levin
-levis
 levitate
 levitated
-leviticus
 levity
 levy
 levying
 lewd
-lewis
 lexical
 lexicon
 liability
@@ -13142,7 +13000,6 @@ linoleum
 linseed
 lint
 linter
-linus
 lion
 lioness
 lipid
@@ -13294,7 +13151,6 @@ logistic
 logistics
 logo
 loin
-lois
 loitering
 lollipop
 lolly
@@ -13364,7 +13220,6 @@ loss
 lossless
 lost
 lotion
-lots
 lotte
 lottery
 lotto
@@ -13422,7 +13277,6 @@ lucerne
 lucid
 lucidity
 lucifer
-lucius
 luck
 lucked
 luckier
@@ -13438,8 +13292,6 @@ luggage
 lugged
 lugger
 lugging
-luis
-lukas
 lukewarm
 lull
 lullaby
@@ -13564,7 +13416,6 @@ madman
 madmen
 madness
 madonna
-madras
 madre
 madrigal
 maduro
@@ -13598,7 +13449,6 @@ magnify
 magnitude
 magnolia
 magnum
-magnus
 magpie
 maharaja
 mahatma
@@ -13625,7 +13475,6 @@ maintain
 maize
 majestic
 majesty
-majlis
 major
 majored
 majoring
@@ -13756,7 +13605,6 @@ marcel
 march
 marched
 marching
-marcos
 mare
 margarine
 margarita
@@ -13776,7 +13624,6 @@ marinated
 marine
 mariner
 mariposa
-maris
 marital
 maritime
 mark
@@ -13792,7 +13639,6 @@ marking
 marksman
 marksmen
 markup
-markus
 marl
 marlin
 marling
@@ -13813,7 +13659,6 @@ marring
 marrow
 marry
 marrying
-marseilles
 marsh
 marshal
 marshaled
@@ -13856,7 +13701,6 @@ masonry
 masque
 mass
 massa
-massachusetts
 massacre
 massacred
 massage
@@ -13911,7 +13755,6 @@ matte
 matted
 matter
 mattered
-matthias
 matting
 mattress
 mature
@@ -13940,7 +13783,6 @@ maximize
 maximized
 maximizer
 maximum
-maximus
 maxwell
 mayan
 maybe
@@ -14101,7 +13943,6 @@ menu
 meow
 meowed
 meowing
-mercedes
 mercenary
 mercer
 merchant
@@ -14221,7 +14062,6 @@ midline
 midnight
 midpoint
 midrange
-mids
 midsize
 midsized
 midst
@@ -14422,6 +14262,7 @@ misused
 misusing
 mite
 miter
+mitered
 mitigate
 mitigated
 mitosis
@@ -14508,6 +14349,7 @@ molasses
 mold
 molded
 molder
+moldering
 molding
 moldy
 mole
@@ -14633,9 +14475,7 @@ moron
 moronic
 morose
 morph
-morpheus
 morphine
-morris
 morro
 morrow
 morse
@@ -14756,7 +14596,6 @@ mufti
 mugged
 mugger
 mugging
-muggles
 muggy
 mulatto
 mulberry
@@ -14957,6 +14796,7 @@ native
 natively
 nativity
 natter
+nattering
 natty
 natural
 naturally
@@ -15111,13 +14951,11 @@ nibble
 nibbled
 nibbler
 nibbling
-nibs
 nice
 nicely
 nicer
 nicest
 niche
-nicholas
 nick
 nicked
 nickel
@@ -15125,11 +14963,8 @@ nicker
 nicking
 nickname
 nicknamed
-nicodemus
-nicolas
 nicotine
 niece
-niels
 nifty
 nigger
 nigh
@@ -15145,7 +14980,6 @@ nightmare
 nighttime
 nighty
 nihilism
-nils
 nimble
 nimbus
 nimrod
@@ -15244,7 +15078,6 @@ nosey
 nosing
 nostalgia
 nostalgic
-nostradamus
 nostril
 nosy
 nota
@@ -15436,7 +15269,6 @@ octagon
 octagonal
 octane
 octave
-octavius
 octopus
 ocular
 oculus
@@ -15453,7 +15285,6 @@ odor
 odorless
 odour
 odyssey
-oedipus
 oeuvre
 offal
 offbeat
@@ -15503,7 +15334,6 @@ oligarchy
 olive
 olivine
 olympiad
-olympus
 ombre
 ombudsman
 omega
@@ -15661,20 +15491,17 @@ origami
 origin
 original
 originate
-orleans
 ornament
 ornate
 orphan
 orphanage
 orphaned
-orpheus
 ortho
 orthodox
 orthodoxy
 orthopedics
 oryx
 oscillate
-osiris
 osmosis
 osmotic
 osprey
@@ -15685,7 +15512,6 @@ ostrich
 other
 otherness
 otherwise
-otis
 otter
 otto
 ottoman
@@ -15951,7 +15777,6 @@ painting
 pair
 paired
 pairing
-pais
 paisley
 pajama
 palace
@@ -15970,7 +15795,6 @@ paling
 palisade
 pall
 palladium
-pallas
 pallet
 palling
 pally
@@ -16097,7 +15921,6 @@ parfait
 pariah
 parietal
 paring
-paris
 parish
 parity
 park
@@ -16247,7 +16070,6 @@ pattie
 patting
 patty
 paucity
-paulus
 pauper
 pause
 paused
@@ -16308,7 +16130,6 @@ peck
 pecked
 pecker
 pecking
-pecos
 pectin
 pectoral
 peculiar
@@ -16353,7 +16174,6 @@ peerless
 peeve
 peeved
 peewee
-pegasus
 pegged
 pegging
 pelagic
@@ -16424,7 +16244,6 @@ perdition
 perdue
 peregrine
 perennial
-peres
 perfect
 perfected
 perfectly
@@ -16438,7 +16257,6 @@ perfumer
 perfusion
 perhaps
 peri
-pericles
 peridot
 peril
 perilous
@@ -16552,9 +16370,7 @@ phenotype
 phenyl
 pheromone
 phew
-philippines
 philology
-phineas
 phlegm
 phobia
 phobic
@@ -16583,7 +16399,6 @@ photosynthesis
 phrase
 phrased
 phrasing
-phyllis
 phylogeny
 physic
 physical
@@ -16697,7 +16512,6 @@ pinot
 pinpoint
 pint
 pinto
-pinus
 pioneer
 pioneered
 pious
@@ -16717,7 +16531,6 @@ piranha
 pirate
 pirated
 pirating
-pisces
 piss
 pissed
 pisser
@@ -16972,7 +16785,6 @@ poker
 pokey
 poking
 polar
-polaris
 polarised
 polarity
 polarized
@@ -17083,7 +16895,6 @@ populated
 populism
 populist
 populous
-populus
 porcelain
 porch
 porcine
@@ -17333,6 +17144,7 @@ pressing
 pressure
 pressured
 prest
+prester
 prestige
 prestigious
 presto
@@ -17426,7 +17238,6 @@ prismatic
 prison
 prisoner
 pristine
-prius
 privacy
 private
 privateer
@@ -17509,7 +17320,6 @@ prolong
 prolonged
 prom
 promenade
-prometheus
 prominent
 promiscuous
 promise
@@ -17584,7 +17394,6 @@ protest
 protested
 protester
 protestor
-proteus
 protocol
 proton
 prototype
@@ -17633,7 +17442,6 @@ prying
 psalm
 psalter
 pseudo
-pseudomonas
 pseudonym
 psoriasis
 psst
@@ -17648,7 +17456,6 @@ psychoanalysis
 psychosis
 psychotic
 puberty
-pubes
 pubescent
 pubic
 public
@@ -17867,7 +17674,6 @@ quench
 quenched
 quencher
 quenching
-quercus
 queried
 query
 querying
@@ -17912,7 +17718,6 @@ quinoa
 quint
 quinta
 quintet
-quintus
 quip
 quipped
 quipping
@@ -18286,7 +18091,6 @@ recede
 receded
 receding
 receipt
-receivables
 receive
 received
 receiver
@@ -18438,7 +18242,6 @@ reenacted
 reenter
 reentered
 reentry
-rees
 reeve
 refer
 referee
@@ -18568,7 +18371,6 @@ reinstall
 reinstate
 reinvent
 reinvest
-reis
 reissue
 reissued
 reissuing
@@ -18691,7 +18493,6 @@ remove
 removed
 remover
 removing
-remus
 renal
 rename
 renamed
@@ -18794,7 +18595,6 @@ reprising
 reproach
 reproduce
 reprogram
-reps
 reptile
 reptilian
 republic
@@ -19095,7 +18895,6 @@ rheumatic
 rhino
 rhinoceros
 rhizome
-rhodes
 rhodium
 rhubarb
 rhyme
@@ -19327,7 +19126,6 @@ romp
 romped
 romper
 romping
-romulus
 rondo
 rood
 roof
@@ -19355,7 +19153,6 @@ roped
 roper
 roping
 roque
-rosales
 rosary
 roscoe
 rose
@@ -19455,7 +19252,6 @@ ruffed
 ruffle
 ruffled
 ruffling
-rufus
 rugby
 rugged
 rugger
@@ -19502,7 +19298,6 @@ rushed
 rusher
 rushing
 rusk
-russ
 russet
 rust
 rusted
@@ -19567,7 +19362,6 @@ sager
 sagged
 sagging
 saggy
-sagittarius
 sahib
 said
 sail
@@ -19722,7 +19516,6 @@ saucy
 saul
 sault
 sauna
-saunders
 sausage
 saute
 sauteed
@@ -19882,7 +19675,6 @@ scooting
 scope
 scoped
 scoping
-scopus
 scorch
 scorched
 scorcher
@@ -20023,7 +19815,6 @@ seamer
 seaming
 seamless
 seamstress
-seamus
 seaplane
 seaport
 sear
@@ -20700,7 +20491,6 @@ signing
 signor
 signora
 signpost
-silas
 silence
 silenced
 silencer
@@ -20792,7 +20582,6 @@ sire
 sired
 siren
 siring
-sirius
 sirloin
 sissy
 sister
@@ -20849,7 +20638,6 @@ skidded
 skidding
 skied
 skier
-skies
 skiff
 skiing
 skilful
@@ -20886,6 +20674,7 @@ skirted
 skirting
 skit
 skitter
+skittered
 skittish
 skull
 skulled
@@ -21404,7 +21193,6 @@ someday
 somehow
 someone
 someplace
-somers
 somerset
 something
 sometime
@@ -21876,7 +21664,6 @@ squish
 squished
 squishing
 squishy
-srinivas
 stab
 stabbed
 stabber
@@ -22228,7 +22015,6 @@ stowed
 stowing
 straddle
 straddled
-stradivarius
 strafing
 straight
 strain
@@ -23010,7 +22796,6 @@ tanto
 tantra
 tantric
 tantrum
-taos
 tape
 taped
 taper
@@ -23046,7 +22831,6 @@ tarsus
 tart
 tartan
 tartar
-tartarus
 tarted
 tarter
 tarzan
@@ -23080,7 +22864,6 @@ taunt
 taunted
 taunting
 taupe
-taurus
 taut
 tavern
 taverner
@@ -23267,7 +23050,6 @@ terry
 terse
 tertiary
 tesla
-tess
 test
 testa
 testable
@@ -23286,7 +23068,6 @@ tether
 tethered
 tethering
 tetra
-texas
 text
 textbook
 textile
@@ -23295,7 +23076,6 @@ textural
 texture
 textured
 texturing
-thais
 thalamus
 than
 thane
@@ -23331,7 +23111,6 @@ then
 thence
 theocracy
 theology
-theophilus
 theorem
 theoretic
 theorist
@@ -23359,7 +23138,6 @@ thermodynamics
 thermos
 thesaurus
 these
-theseus
 thesis
 theta
 they
@@ -23401,7 +23179,6 @@ thirty
 this
 thistle
 thither
-thomas
 thong
 thoracic
 thorax
@@ -23413,7 +23190,6 @@ thorough
 thoroughness
 thorp
 thorpe
-thos
 those
 thou
 though
@@ -23502,7 +23278,6 @@ thymus
 thyroid
 thyself
 tiara
-tiberius
 tibia
 tibial
 tick
@@ -23543,7 +23318,6 @@ tightly
 tightness
 tightrope
 tigress
-tigris
 tiki
 tilapia
 tilbury
@@ -23631,10 +23405,10 @@ titian
 title
 titled
 titter
+tittering
 tittle
 titty
 titular
-titus
 toad
 toast
 toasted
@@ -23642,7 +23416,6 @@ toaster
 toasting
 toasty
 tobacco
-tobias
 toby
 today
 toddler
@@ -23681,7 +23454,6 @@ toller
 tolling
 toluene
 tomahawk
-tomas
 tomato
 tomb
 tomboy
@@ -23922,7 +23694,6 @@ traveller
 traverse
 traversed
 travesty
-travis
 trawl
 trawled
 trawler
@@ -24307,7 +24078,6 @@ typing
 typist
 typo
 typology
-tyrannosaurus
 tyranny
 tyrant
 tyre
@@ -24328,7 +24098,6 @@ ultimate
 ultimatum
 ultimo
 ultra
-ulysses
 umbilical
 umbrella
 umpire
@@ -24719,7 +24488,6 @@ upward
 upwardly
 upwards
 uranium
-uranus
 urban
 urbane
 urbanism
@@ -24996,7 +24764,6 @@ vestige
 vestigial
 vesting
 vestry
-vesuvius
 veteran
 veto
 vetoed
@@ -25404,7 +25171,6 @@ waxed
 waxer
 waxing
 waxy
-ways
 wayside
 wayward
 weak
@@ -26022,12 +25788,12 @@ xenia
 xenon
 xerox
 xeroxed
-xmas
 yacht
 yachting
 yahoo
 yakking
 yammer
+yammering
 yang
 yank
 yanked
@@ -26122,7 +25888,6 @@ zeroing
 zest
 zesty
 zeta
-zeus
 zigzag
 zigzagged
 zilch
@@ -26137,7 +25902,6 @@ zipper
 zippered
 zipping
 zippy
-zips
 zircon
 zirconia
 zirconium

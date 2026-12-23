@@ -1,5 +1,6 @@
 aahing
 aarrgh
+abacus
 abased
 abaser
 abasia
@@ -7,6 +8,7 @@ abated
 abater
 abator
 abbacy
+abbess
 abduce
 abduct
 abelia
@@ -45,6 +47,7 @@ acarid
 accede
 accent
 accept
+access
 accord
 accost
 accrue
@@ -64,6 +67,7 @@ acinar
 acinic
 acnode
 acquit
+across
 acting
 action
 active
@@ -244,6 +248,7 @@ alumin
 alumna
 alumni
 alvine
+always
 amadou
 amarna
 amatol
@@ -260,6 +265,7 @@ ambush
 amebae
 ameban
 amebic
+amends
 amerce
 amidic
 amidin
@@ -304,12 +310,14 @@ angler
 angora
 anilin
 animal
+animus
 anisic
 ankled
 anklet
 ankush
 anlace
 anlage
+annals
 anneal
 annexe
 annual
@@ -465,6 +473,7 @@ asrama
 assail
 assent
 assert
+assess
 assign
 assist
 assize
@@ -887,6 +896,7 @@ biaxal
 bibbed
 bibber
 bicarb
+biceps
 bicker
 bicorn
 bicron
@@ -1339,6 +1349,7 @@ byelaw
 bygone
 byline
 byname
+bypass
 bypast
 bypath
 byplay
@@ -1361,7 +1372,9 @@ cached
 cachet
 cachou
 cackle
+cactus
 caddie
+caddis
 cadent
 cadged
 cadger
@@ -1397,6 +1410,7 @@ called
 caller
 callet
 callow
+callus
 calmed
 calmer
 calmly
@@ -1414,6 +1428,7 @@ camise
 camlet
 camped
 camper
+campus
 canape
 canard
 canary
@@ -1446,6 +1461,7 @@ cantle
 canton
 cantor
 canula
+canvas
 canyon
 capful
 capita
@@ -1469,6 +1485,7 @@ carder
 cardia
 careen
 career
+caress
 carful
 carhop
 caribe
@@ -1490,6 +1507,7 @@ carped
 carpel
 carper
 carpet
+carpus
 carrel
 carrom
 carrot
@@ -1521,6 +1539,7 @@ casked
 casket
 casque
 cassia
+cassis
 caster
 castle
 castor
@@ -1538,6 +1557,7 @@ catsup
 catted
 cattie
 cattle
+caucus
 caudad
 caudal
 caudex
@@ -1573,6 +1593,7 @@ cenote
 censed
 censer
 censor
+census
 cental
 center
 centra
@@ -1674,6 +1695,7 @@ chimla
 chinch
 chined
 chinky
+chinos
 chintz
 chippy
 chiral
@@ -1700,6 +1722,7 @@ choral
 chorea
 chored
 choric
+chorus
 chosen
 chough
 chouse
@@ -1733,7 +1756,9 @@ cineol
 cinque
 cipher
 circle
+circus
 cirque
+cirrus
 cither
 citied
 citify
@@ -1744,6 +1769,8 @@ citral
 citric
 citrin
 citron
+citrus
+civics
 civism
 clammy
 clamor
@@ -1868,6 +1895,7 @@ coiler
 coined
 coiner
 coital
+coitus
 cojoin
 coking
 colder
@@ -1983,6 +2011,7 @@ cornua
 corody
 corona
 corpse
+corpus
 corral
 corrie
 corsac
@@ -2001,6 +2030,7 @@ cosign
 cosily
 cosine
 cosmic
+cosmos
 cosset
 costae
 costal
@@ -2101,11 +2131,13 @@ crimpy
 cringe
 crinum
 crisic
+crisis
 crispy
 crissa
 crista
 critic
 croaky
+crocus
 crojik
 crosse
 crotch
@@ -2347,6 +2379,7 @@ debase
 debate
 debeak
 debone
+debris
 debtor
 debunk
 decade
@@ -2461,6 +2494,7 @@ deride
 derive
 dermal
 dermic
+dermis
 desalt
 desand
 descry
@@ -2562,6 +2596,7 @@ dinger
 dingey
 dinghy
 dingle
+dingus
 dining
 dinked
 dinkey
@@ -2595,6 +2630,7 @@ disarm
 disbar
 disbud
 disced
+discus
 dished
 disked
 dismal
@@ -2662,6 +2698,7 @@ donsie
 donzel
 doodad
 doodle
+doofus
 doolee
 doolie
 doomed
@@ -2821,6 +2858,7 @@ duping
 duplex
 dupped
 durbar
+duress
 durian
 during
 durion
@@ -2893,6 +2931,7 @@ egging
 eggnog
 egoism
 egoist
+egress
 eidola
 eighth
 eighty
@@ -2933,11 +2972,13 @@ embody
 emboli
 emboly
 embosk
+emboss
 embrue
 embryo
 emceed
 emerge
 emerod
+emesis
 emetic
 emetin
 emeute
@@ -3078,6 +3119,7 @@ etcher
 eterne
 ethane
 ethene
+ethics
 ethion
 ethnic
 ethoxy
@@ -3110,6 +3152,7 @@ examen
 exarch
 exceed
 except
+excess
 excide
 excise
 excite
@@ -3125,6 +3168,7 @@ exiled
 exilic
 exited
 exodoi
+exodus
 exogen
 exonic
 exotic
@@ -3166,6 +3210,7 @@ facula
 fadged
 fading
 faecal
+faeces
 faerie
 fagged
 faggot
@@ -3191,6 +3236,7 @@ family
 famine
 faming
 famish
+famous
 famuli
 fandom
 fanega
@@ -3469,6 +3515,7 @@ foemen
 foetal
 foetid
 foetor
+foetus
 fogbow
 fogdog
 fogged
@@ -3549,6 +3596,7 @@ foxier
 foxily
 foxing
 fozier
+fracas
 fracti
 fraena
 fraise
@@ -3626,9 +3674,11 @@ fuming
 fumuli
 funded
 fundic
+fundus
 funest
 fungal
 fungic
+fungus
 funked
 funker
 funkia
@@ -3805,6 +3855,7 @@ gender
 genera
 geneva
 genial
+genius
 genome
 gentil
 gentle
@@ -3871,6 +3922,7 @@ girted
 gitano
 gittin
 giving
+glacis
 gladly
 glaire
 glairy
@@ -3924,8 +3976,10 @@ gnarly
 gnatty
 gnawed
 gnawer
+gneiss
 gnomic
 gnomon
+gnosis
 goaded
 goaled
 goalie
@@ -4012,6 +4066,7 @@ grassy
 grated
 grater
 gratin
+gratis
 graved
 gravel
 graven
@@ -4162,6 +4217,7 @@ hafter
 hagbut
 hagdon
 hagged
+haggis
 haggle
 hailed
 hailer
@@ -4217,6 +4273,7 @@ happed
 happen
 hapten
 haptic
+harass
 harbor
 harden
 harder
@@ -4346,6 +4403,7 @@ hermit
 hernia
 heroic
 heroin
+herpes
 hetero
 hetman
 hewing
@@ -4357,6 +4415,7 @@ hexose
 heyday
 heydey
 hiatal
+hiatus
 hiccup
 hickey
 hidden
@@ -4511,6 +4570,7 @@ hoyden
 hubbly
 hubbub
 hubcap
+hubris
 huckle
 huddle
 huffed
@@ -4531,6 +4591,7 @@ humbug
 humeri
 hummed
 hummer
+hummus
 humour
 humped
 humvee
@@ -4915,6 +4976,7 @@ jowing
 jowled
 joyful
 joying
+joyous
 joypop
 jubbah
 jubhah
@@ -5422,6 +5484,7 @@ litchi
 lither
 lithia
 lithic
+litmus
 litten
 litter
 little
@@ -5600,6 +5663,7 @@ madden
 madder
 madman
 madmen
+madras
 maduro
 maenad
 maffia
@@ -5672,6 +5736,7 @@ manque
 mantel
 mantic
 mantid
+mantis
 mantle
 mantra
 mantua
@@ -5679,6 +5744,7 @@ manual
 manure
 mapped
 mapper
+maquis
 maraca
 maraud
 marble
@@ -5727,6 +5793,7 @@ master
 mastic
 mastix
 mating
+matins
 matrix
 matron
 matsah
@@ -5770,6 +5837,7 @@ measle
 measly
 meatal
 meated
+meatus
 medaka
 meddle
 medfly
@@ -5816,6 +5884,7 @@ mensae
 mensal
 mensch
 mensed
+menses
 mental
 mentor
 mentum
@@ -6028,6 +6097,7 @@ mopped
 mopper
 moppet
 morale
+morass
 morbid
 moreen
 morgan
@@ -6073,6 +6143,7 @@ mucluc
 mucoid
 mucosa
 mucose
+mucous
 mudcap
 mudcat
 mudded
@@ -6282,6 +6353,7 @@ nilgau
 nilled
 nimble
 nimbly
+nimbus
 nimmed
 nimrod
 ninety
@@ -6405,6 +6477,7 @@ oblate
 oblige
 oblong
 oboist
+obsess
 obtain
 obtect
 obtest
@@ -6427,9 +6500,11 @@ octavo
 octopi
 octroi
 ocular
+oculus
 oddest
 oddish
 oddity
+odious
 odored
 oedema
 oeuvre
@@ -6475,6 +6550,7 @@ onside
 onward
 oocyst
 oocyte
+oodles
 oogamy
 oogeny
 oohing
@@ -6500,6 +6576,7 @@ opined
 opioid
 oppose
 oppugn
+optics
 optima
 optime
 opting
@@ -6557,6 +6634,7 @@ ostomy
 otalgy
 otiose
 otitic
+otitis
 ottava
 ouched
 ourang
@@ -6664,6 +6742,7 @@ palmer
 palpal
 palter
 paltry
+pampas
 pamper
 panada
 panama
@@ -6744,8 +6823,10 @@ pastry
 pataca
 patchy
 patent
+pathos
 patina
 patine
+patois
 patrol
 patron
 patted
@@ -6829,6 +6910,7 @@ pelted
 pelter
 peltry
 pelvic
+pelvis
 penang
 pencel
 pencil
@@ -7059,9 +7141,11 @@ plenum
 pleura
 plexal
 plexor
+plexus
 pliant
 plicae
 plical
+pliers
 plight
 plinth
 plisky
@@ -7157,6 +7241,7 @@ poring
 porism
 porker
 porose
+porous
 portal
 ported
 porter
@@ -7205,12 +7290,14 @@ praise
 prance
 prated
 prater
+praxis
 prayed
 prayer
 preach
 preact
 preamp
 prearm
+precis
 precut
 prefab
 prefer
@@ -7243,6 +7330,7 @@ primal
 primed
 primer
 primly
+primus
 prince
 priory
 prised
@@ -7447,6 +7535,7 @@ rabbet
 rabbin
 rabbit
 rabble
+rabies
 raceme
 rachet
 racial
@@ -7466,6 +7555,7 @@ radial
 radian
 radish
 radium
+radius
 radome
 radula
 raffia
@@ -7618,6 +7708,7 @@ recast
 recede
 recent
 recept
+recess
 rechew
 recipe
 recite
@@ -7638,6 +7729,7 @@ recoup
 rectal
 rector
 rectum
+rectus
 recuse
 redact
 redate
@@ -7778,6 +7870,7 @@ remend
 remind
 remint
 remise
+remiss
 remixt
 remold
 remora
@@ -7933,6 +8026,7 @@ rewrap
 rezone
 rhaphe
 rhebok
+rhesus
 rhetor
 rheumy
 rhinal
@@ -7954,12 +8048,14 @@ riblet
 ribose
 richen
 richer
+riches
 richly
 ricing
 ricked
 rickey
 ricrac
 rictal
+rictus
 ridded
 ridden
 ridder
@@ -8114,6 +8210,7 @@ rubric
 ruched
 rucked
 ruckle
+ruckus
 rudder
 ruddle
 rudely
@@ -8122,6 +8219,7 @@ rueful
 ruffed
 ruffle
 ruffly
+rufous
 rugate
 rugged
 rugger
@@ -8140,6 +8238,7 @@ rummer
 rumour
 rumple
 rumply
+rumpus
 rundle
 runkle
 runlet
@@ -8460,6 +8559,7 @@ sensed
 sensor
 sensum
 sentry
+sepsis
 septal
 septet
 septic
@@ -8474,10 +8574,12 @@ serein
 serene
 serest
 serial
+series
 serine
 sering
 sermon
 serosa
+serous
 serval
 served
 server
@@ -8538,6 +8640,7 @@ shaven
 shaver
 shavie
 shawed
+shears
 sheath
 sheave
 sheeny
@@ -8589,6 +8692,7 @@ shooed
 shoppe
 shoran
 shored
+shorts
 shorty
 should
 shoved
@@ -8612,6 +8716,7 @@ shrove
 shrunk
 shtetl
 shtick
+shucks
 shuted
 shyest
 shying
@@ -9092,12 +9197,14 @@ stared
 starer
 starry
 starve
+stasis
 statal
 stated
 stater
 static
 stator
 statue
+status
 staved
 stayed
 stayer
@@ -9174,6 +9281,7 @@ stream
 streek
 streel
 street
+stress
 strewn
 striae
 strick
@@ -9214,6 +9322,7 @@ stylar
 styled
 styler
 stylet
+stylus
 stymie
 styrax
 suable
@@ -9257,6 +9366,7 @@ suitor
 sukkah
 sukkot
 sulcal
+sulcus
 suldan
 sulfid
 sulfur
@@ -9443,6 +9553,7 @@ tarpon
 tarred
 tarsal
 tarsia
+tarsus
 tartan
 tartar
 tarted
@@ -9528,6 +9639,7 @@ tender
 tendon
 teniae
 tenner
+tennis
 tenour
 tenpin
 tenrec
@@ -9565,6 +9677,7 @@ testae
 tested
 testee
 tester
+testis
 teston
 tetany
 tetchy
@@ -9576,12 +9689,14 @@ tewing
 thairm
 thaler
 thalli
+thanks
 thatch
 thawed
 thawer
 thecae
 thecal
 theine
+theirs
 theism
 theist
 themed
@@ -9590,6 +9705,7 @@ thenar
 thence
 theory
 therme
+thesis
 thetic
 thieve
 thinly
@@ -9618,6 +9734,7 @@ thresh
 thrice
 thrift
 thrill
+thrips
 thrive
 throat
 throne
@@ -9633,6 +9750,7 @@ thwart
 thymey
 thymic
 thymol
+thymus
 thyrse
 thyrsi
 tibiae
@@ -9655,6 +9773,7 @@ tierce
 tiered
 tiffed
 tiffin
+tights
 tiglon
 tiling
 tilled
@@ -9816,6 +9935,7 @@ tracer
 traded
 trader
 tragic
+tragus
 tramel
 trance
 trapan
@@ -9854,6 +9974,7 @@ triose
 triple
 triply
 tripod
+tripos
 trippy
 triste
 triter
@@ -9982,6 +10103,7 @@ tymbal
 tympan
 tyning
 typhon
+typhus
 typier
 typify
 typing
@@ -10038,6 +10160,7 @@ uncurb
 uncurl
 uncute
 undead
+undies
 undine
 undock
 undoer
@@ -10092,6 +10215,7 @@ unlade
 unlaid
 unlash
 unlead
+unless
 unlike
 unlink
 unlive
@@ -10264,6 +10388,7 @@ usably
 usance
 useful
 usurer
+uterus
 utmost
 utopia
 uvulae
@@ -10349,6 +10474,7 @@ venial
 venine
 venire
 venose
+venous
 vented
 venter
 venule
@@ -10372,6 +10498,7 @@ versed
 verser
 verset
 verste
+versus
 vertex
 vervet
 vesica
@@ -10405,12 +10532,14 @@ vilely
 vilest
 vilify
 villae
+villus
 vimina
 vineal
 vinery
 vinier
 vinify
 vining
+vinous
 violet
 violin
 virago
@@ -10513,6 +10642,7 @@ wallie
 wallop
 wallow
 walnut
+walrus
 wamble
 wambly
 wampum
@@ -10661,6 +10791,7 @@ whiter
 whitey
 wholly
 whomso
+whoops
 whoosh
 whored
 whydah
@@ -10945,6 +11076,7 @@ zoomed
 zoonal
 zoster
 zouave
+zounds
 zoysia
 zydeco
 zygoid
