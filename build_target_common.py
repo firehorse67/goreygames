@@ -119,7 +119,7 @@ def main():
 
     # --- Pass 2: inflection boost ---
     boosted = 0
-    for w in full:
+    for w in sorted(full):  # sorted: boosted words can be bases for later ones
         if w in common or len(w) < 4 or not w.isalpha() or w in banned:
             continue
         if zipf_frequency(w, "en") < MIN_INFLECTION_FREQ:

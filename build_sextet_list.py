@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 from pathlib import Path
 
-BASE_FILE = Path("wordlist.txt")      # your current list
-EXTRA_FILE = Path("sextet_extra.txt")   # optional manual additions
+BASE_FILE = Path("sextet_words.txt")   # current list, refined in place
+EXTRA_FILE = Path("sextet_extra.txt")   # hand-checked additions, incl. real words ending in S
 OUT_FILE  = Path("sextet_words.txt")    # final file for the game
 
 # Very common proper nouns / abbrevs to exclude even if lowercase
@@ -26,15 +26,16 @@ def load_words(path: Path) -> set[str]:
             words.add(w)
     return words
 
-def acceptable(word: str) -> bool:
+def acceptable(word: str, extra: set[str]) -> bool:
     # length must be 6
     if len(word) != 6:
         return False
     # pure letters only (no hyphens, apostrophes, etc.)
     if not word.isalpha():
         return False
-    # no words ending in 's' (drops plurals and 3rd-person verbs)
-    if word.endswith("s"):
+    # no words ending in 's' (drops plurals and 3rd-person verbs) unless
+    # hand-checked in sextet_extra.txt (CIRCUS, ALWAYS, STATUS ...)
+    if word.endswith("s") and word not in extra:
         return False
     # no obvious proper nouns (you can expand this set)
     if word in PROPER_LIKE:
@@ -51,7 +52,7 @@ def main():
 
     # merge and filter
     all_words = base | extra
-    cleaned = {w for w in all_words if acceptable(w)}
+    cleaned = {w for w in all_words if acceptable(w, extra)}
 
     # write one word per line, sorted
     with OUT_FILE.open("w", encoding="utf-8") as out:

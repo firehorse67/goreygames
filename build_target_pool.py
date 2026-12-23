@@ -37,20 +37,12 @@ def load_words(path: Path) -> list[str]:
     return [w.strip().lower() for w in path.open("r", encoding="utf-8") if w.strip()]
 
 
-def is_excluded_plural(word: str, full: set[str]) -> bool:
-    """Mirror the in-game plural filter: drop S-plurals whose base is a word."""
-    if not word.endswith("s") or word.endswith("ss"):
-        return False
-    base = word[:-1]
-    return base in full or base + "e" in full
-
-
 def main():
     full = set(load_words(FULL_FILE))
     banned = set(load_words(BAN_FILE))
     common = [
         w for w in load_words(COMMON_FILE)
-        if len(w) >= 4 and not is_excluded_plural(w, full)
+        if len(w) >= 4
     ]
     # Precompute letter data for the scoring words once.
     common_data = [(w, Counter(w), set(w)) for w in common]
@@ -58,7 +50,6 @@ def main():
     candidates = sorted({
         w for w in load_words(FINAL_FILE)
         if len(w) == 9 and w.isalpha() and w in full and w not in banned
-        and not is_excluded_plural(w, full)
         and zipf_frequency(w, "en") >= FREQ_THRESHOLD
     })
 

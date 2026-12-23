@@ -15,7 +15,7 @@ behind most word-game dictionaries), while still excluding regular
 inflections (plain plurals, y-to-ies plurals, and sibilant -es forms) of
 words already in the dictionary -- so "No plurals" guesses are still
 correctly blocked, matching the game's existing design and the runtime
-pluralExcluded() check in target.html.
+isPlural() check in target.html.
 
 Requires: pip install english_words
 """
@@ -24,6 +24,7 @@ from english_words import get_english_words_set
 from wordfreq import zipf_frequency
 
 FULL_FILE = Path("target_full.txt")
+FINAL_FILE = Path("target_final.txt")
 
 # web2 (Webster's 1913) is full of archaic scientific/botanical Latin terms
 # that would make the "obscure words still allowed" complaint worse, so
@@ -40,6 +41,9 @@ FORCE_INCLUDE = {
     "nowadays", "indoors", "outdoors", "upstairs", "downstairs", "sideways",
     "overseas", "outwards", "inwards", "upwards", "downwards", "onwards",
     "anyways", "crossways", "northwards", "southwards", "eastwards", "westwards",
+    # listed only as proper nouns, or caught as plurals, in web2
+    "cactus", "cannabis", "hibiscus", "nemesis", "narcissus",
+    "ourselves", "yourselves",
     # possessive pronouns, coincidentally "base + s"
     "yours", "theirs", "hers",
     # standalone words whose coincidental "base" is an unrelated archaic/rare word
@@ -61,7 +65,20 @@ FORCE_INCLUDE = {
 # web2 includes some personal/mythological names that read as ordinary
 # words to a frequency check (they appear often in running text) but are
 # proper nouns, which the game explicitly excludes.
-EXCLUDE_PROPER = {"moses", "hans", "eurystheus", "eumolpus", "wyss"}
+EXCLUDE_PROPER = {
+    "moses", "hans", "eurystheus", "eumolpus", "wyss", "albus", "arles",
+    "betis", "calais", "camus", "collins", "cornwallis", "cyrus", "degas",
+    "dickens", "eros", "flores", "gervais", "goldilocks", "gris", "gros",
+    "johannes", "lewis", "maris", "marseilles", "maximus", "morris", "muggles",
+    "pais", "prius", "quintus", "reis", "rufus", "sagittarius", "saunders",
+    "somers", "travis", "vesuvius",
+    # inflections the checks below cannot see
+    "goes", "exes", "receivables",
+}
+
+# Real words whose 3-letter "base" is unrelated (NEWS is not the plural of NEW).
+KEEP_SHORT = {"news", "ours", "odds", "suds", "dibs", "lens", "this", "thus",
+              "plus", "bias", "onus", "anus", "opus", "iris", "ibis", "axis"}
 
 
 def is_regular_inflection(word: str, full: set[str]) -> bool:
@@ -72,14 +89,22 @@ def is_regular_inflection(word: str, full: set[str]) -> bool:
         bases.append(word[:-3] + "y")        # parties -> party
     if word.endswith("es") and len(word) >= 5:
         bases.append(word[:-2])              # foxes -> fox, watches -> watch
+    if word.endswith("ves"):
+        bases.append(word[:-3] + "f")        # elves -> elf, wolves -> wolf
     return any(b in full or (b + "e") in full for b in bases)
 
 
 def main():
-    full = {w.strip().lower() for w in FULL_FILE.read_text().splitlines() if w.strip()}
-    before = len(full)
+    # Rebuild the S-words from scratch so the script can be re-run safely.
+    current = {w.strip().lower() for w in FULL_FILE.read_text().splitlines() if w.strip()}
+    before = len(current)
+    full = {w for w in current if not w.endswith("s")}
 
-    source = get_english_words_set(["web2"], lower=True)
+    # Entries that only exist capitalised in web2 are proper nouns.
+    source = {w for w in get_english_words_set(["web2"]) if w.islower()}
+    # Possible plural bases the accept list lacks: 3-letter words and S-words.
+    bases = full | {w for w in source if zipf_frequency(w, "en") >= 2.5
+                    and (len(w) == 3 or w.endswith("ss"))}
     candidates = {
         w for w in source
         if w.isalpha() and len(w) >= 4 and w.endswith("s")
@@ -96,7 +121,7 @@ def main():
         if w.endswith("ss"):
             added.add(w)                     # class, press -- never a plural form
             continue
-        if not is_regular_inflection(w, full):
+        if w in KEEP_SHORT or not is_regular_inflection(w, bases):
             added.add(w)
     added |= (FORCE_INCLUDE - full)
 
@@ -105,6 +130,11 @@ def main():
     with FULL_FILE.open("w", encoding="utf-8") as out:
         for w in sorted(full):
             out.write(w + "\n")
+
+    # Keep the 9-letter answer candidates in step.
+    final = {w.strip().lower() for w in FINAL_FILE.read_text().splitlines() if w.strip()}
+    final = {w for w in final if not w.endswith("s")} | {w for w in added if len(w) == 9}
+    FINAL_FILE.write_text("".join(w + "\n" for w in sorted(final)))
 
     print(f"Before:  {before}")
     print(f"Added:   {len(added)}  (S-ending words that are not plain inflections)")

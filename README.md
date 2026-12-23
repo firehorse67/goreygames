@@ -26,12 +26,12 @@ Target uses a **two-tier dictionary**: guesses are accepted against the full ~69
 | `target_common.txt` | Target scoring dictionary (frequency-filtered + inflection-boosted, ~26k words) |
 | `target_final.txt` | Source 9-letter word list used to generate `target_pool.txt` |
 | `build_sextet_answers.py` | Regenerates `sextet_answers.txt` from `sextet_words.txt` using word frequency |
-| `build_sextet_list.py` | Regenerates `sextet_words.txt` from a base word list |
-| `build_target_full_s_words.py` | One-off repair that restored real S-ending words (CHAOS, VIRUS, ALWAYS, PHYSICS, ...) to `target_full.txt`, which previously excluded every word ending in S, not just plurals |
+| `build_sextet_list.py` | Refines `sextet_words.txt` in place, adding `sextet_extra.txt` |
+| `build_target_full_s_words.py` | Rebuilds the real S-ending words (CHAOS, ALWAYS, PHYSICS, ...) in `target_full.txt` and `target_final.txt`, leaving out plurals and proper nouns |
 | `build_target_common.py` | Regenerates `target_common.txt` from `target_full.txt` using word frequency |
 | `build_target_pool.py` | Regenerates `target_pool.txt` (≥40 findable scoring words per puzzle) |
 
-Optional override files (one word per line, not required to exist): `sextet_ban.txt` / `sextet_keep.txt` for Sextet answers, `target_ban.txt` / `target_keep.txt` for Target scoring and puzzles.
+Optional override files (one word per line, not required to exist): `sextet_extra.txt` for extra Sextet guesses (the only way in for words ending in S), `sextet_ban.txt` / `sextet_keep.txt` for Sextet answers, `target_ban.txt` / `target_keep.txt` for Target scoring and puzzles.
 
 ## Regenerating word lists
 
@@ -60,6 +60,6 @@ Google Analytics 4 via the goreygames Firebase project. Events tracked:
 - `game_complete` — win/loss with guess count (Sextet); words found, bonus words and total (Target)
 - `target_found` — when the 9-letter word is found (Target)
 
-## Copyright
+## Licence
 
-© Michael Gorey. All rights reserved.
+Released under the [MIT License](LICENSE).
